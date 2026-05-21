@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>제철고 유형 검사 (MBTI)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏫 제철고등학교 유형 검사</h1>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progress"></div>
+        </div>
+
+        <div class="quiz-box">
+            <h2 id="question-text">질문을 불러오는 중입니다...</h2>
+            
+            <div class="options-container">
+                <span class="label agree">그렇다</span>
+                <div class="circle-group">
+                    <button class="circle agree-lg" data-value="2" title="매우 그렇다"></button>
+                    <button class="circle agree-sm" data-value="1" title="동의함"></button>
+                    <button class="circle neutral" data-value="0" title="보통이다"></button>
+                    <button class="circle disagree-sm" data-value="-1" title="비동의함"></button>
+                    <button class="circle disagree-lg" data-value="-2" title="매우 아니다"></button>
+                </div>
+                <span class="label disagree">그렇지<br>않다</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
